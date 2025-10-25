@@ -1,0 +1,13 @@
+# Dependencies
+/vendor/
+
+# Environment
+.env
+
+# Uploads and backups
+public/uploads/
+storage/uploads/
+storage/backups/
+
+# Misc
+.DS_Store
